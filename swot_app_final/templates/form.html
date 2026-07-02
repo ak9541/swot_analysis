@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SWOT Analysis</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f6f8;
+        }
+
+        .box {
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+        }
+
+        .strength {
+            background-color: #d1e7dd;
+        }
+
+        .weakness {
+            background-color: #f8d7da;
+        }
+
+        .opportunity {
+            background-color: #cfe2ff;
+        }
+
+        .threat {
+            background-color: #fff3cd;
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">SWOT Analysis</h2>
+
+    <form method="POST" action="/analyze">
+
+        <div class="row">
+
+            <!-- Strength -->
+            <div class="col-6 box strength">
+                <div class="title">Strength</div>
+
+                <input list="strength-list"
+                       name="strength"
+                       class="form-control mt-2"
+                       placeholder="Type strength keyword">
+
+                <datalist id="strength-list">
+                    <option value="communication">
+                    <option value="leadership">
+                    <option value="coding">
+                    <option value="discipline">
+                    <option value="teamwork">
+                </datalist>
+            </div>
+
+            <!-- Weakness -->
+            <div class="col-6 box weakness">
+                <div class="title">Weakness</div>
+
+                <input list="weakness-list"
+                       name="weakness"
+                       class="form-control mt-2"
+                       placeholder="Type weakness keyword">
+
+                <datalist id="weakness-list">
+                    <option value="procrastination">
+                    <option value="stress">
+                    <option value="poor focus">
+                    <option value="low budget">
+                </datalist>
+            </div>
+
+        </div>
+
+        <div class="row mt-3">
+
+            <!-- Opportunity -->
+            <div class="col-6 box opportunity">
+                <div class="title">Opportunity</div>
+
+                <input list="opportunity-list"
+                       name="opportunity"
+                       class="form-control mt-2"
+                       placeholder="Type opportunity keyword">
+
+                <datalist id="opportunity-list">
+                    <option value="market growth">
+                    <option value="startup">
+                    <option value="internship">
+                    <option value="higher studies">
+                </datalist>
+            </div>
+
+            <!-- Threat -->
+            <div class="col-6 box threat">
+                <div class="title">Threat</div>
+
+                <input list="threat-list"
+                       name="threat"
+                       class="form-control mt-2"
+                       placeholder="Type threat keyword">
+
+                <datalist id="threat-list">
+                    <option value="competition">
+                    <option value="economic crisis">
+                    <option value="burnout">
+                    <option value="job shortage">
+                </datalist>
+            </div>
+
+        </div>
+
+        <button class="btn btn-dark w-100 mt-4">
+            Analyze
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

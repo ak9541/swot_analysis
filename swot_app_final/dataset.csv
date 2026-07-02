@@ -1,0 +1,225 @@
+keyword,category,suggestion,weight
+
+communication,strength,Improve teamwork and collaboration,3
+leadership,strength,Take leadership responsibilities,4
+technical skills,strength,Apply for advanced projects,5
+coding,strength,Build real-world applications,5
+problem solving,strength,Participate in hackathons,4
+creativity,strength,Use innovative thinking in projects,4
+confidence,strength,Improve public speaking and presentations,3
+discipline,strength,Maintain consistency in work,4
+teamwork,strength,Work effectively in group activities,3
+adaptability,strength,Learn new technologies quickly,4
+time management,strength,Plan tasks efficiently,4
+fast learner,strength,Take advanced certifications,5
+focus,strength,Avoid distractions during work,3
+research,strength,Work on analytical projects,4
+presentation skills,strength,Improve communication delivery,3
+networking,strength,Build professional connections,3
+positive attitude,strength,Improve workplace culture,3
+hardworking,strength,Handle challenging tasks confidently,4
+analytical thinking,strength,Solve complex business problems,5
+self motivation,strength,Maintain continuous improvement,4
+
+procrastination,weakness,Create daily schedules,4
+low budget,weakness,Reduce unnecessary expenses,4
+lack of skills,weakness,Take online training courses,5
+poor communication,weakness,Practice speaking regularly,4
+stress,weakness,Maintain work-life balance,3
+overthinking,weakness,Focus on practical execution,3
+poor marketing,weakness,Improve digital marketing strategy,4
+laziness,weakness,Set productivity goals,4
+distraction,weakness,Avoid social media during work,3
+fear of failure,weakness,Build confidence through practice,4
+poor time management,weakness,Use planners and reminders,5
+lack of confidence,weakness,Participate in presentations,4
+limited resources,weakness,Prioritize important tasks,3
+impatience,weakness,Practice strategic planning,2
+low attendance,weakness,Improve consistency in studies,3
+poor teamwork,weakness,Participate in group activities,3
+lack of experience,weakness,Work on internships and projects,4
+financial issues,weakness,Seek funding or scholarships,4
+slow learning,weakness,Practice concepts daily,3
+poor focus,weakness,Use concentration techniques,4
+
+market growth,opportunity,Expand business operations,5
+new technology,opportunity,Adopt automation and AI tools,5
+internship,opportunity,Gain industry experience,4
+higher studies,opportunity,Pursue specialization programs,4
+scholarship,opportunity,Apply for educational funding,3
+startup,opportunity,Develop innovative business ideas,5
+online business,opportunity,Use e-commerce platforms,4
+freelancing,opportunity,Build independent income sources,4
+network expansion,opportunity,Collaborate with professionals,3
+social media marketing,opportunity,Promote products digitally,4
+government support,opportunity,Apply for startup schemes,4
+high demand,opportunity,Increase production or services,5
+certification,opportunity,Gain additional qualifications,3
+placement training,opportunity,Improve job opportunities,4
+remote work,opportunity,Work with global companies,4
+business partnership,opportunity,Collaborate with investors,4
+skill development,opportunity,Learn trending technologies,5
+digital transformation,opportunity,Upgrade business systems,5
+competitive exams,opportunity,Prepare for career opportunities,4
+personal branding,opportunity,Build online professional presence,3
+
+competition,threat,Improve uniqueness and quality,5
+economic crisis,threat,Maintain financial backup plans,4
+cyber attack,threat,Strengthen digital security,5
+job shortage,threat,Improve multiple skills,4
+market saturation,threat,Focus on innovation,4
+high expenses,threat,Control operational costs,3
+technology changes,threat,Continuously update skills,4
+customer loss,threat,Improve customer satisfaction,4
+poor economy,threat,Plan financial management carefully,4
+business failure,threat,Analyze risks before investment,5
+low grades,threat,Improve study consistency,3
+health issues,threat,Maintain healthy routines,3
+negative influence,threat,Stay focused on goals,3
+burnout,threat,Take proper rest and breaks,4
+data loss,threat,Maintain regular backups,4
+inflation,threat,Optimize budgeting strategies,3
+time pressure,threat,Improve planning and scheduling,3
+social media addiction,threat,Limit screen time,4
+lack of opportunities,threat,Expand professional networking,4
+project delay,threat,Follow proper sprint planning,3
+
+communication,weakness,Practice speaking and presentation skills regularly,4
+leadership,weakness,Develop leadership through team activities,3
+technical skills,weakness,Take technical certification courses,4
+problem solving,weakness,Practice analytical exercises daily,3
+creativity,weakness,Explore innovative thinking methods,3
+confidence,weakness,Build confidence through presentations and practice,4
+discipline,weakness,Create structured daily routines,3
+teamwork,weakness,Participate in collaborative projects,3
+adaptability,weakness,Expose yourself to new environments gradually,3
+time management,weakness,Use planners and scheduling tools,4
+fast learner,weakness,Strengthen learning retention techniques,2
+focus,weakness,Reduce distractions and improve concentration,4
+research,weakness,Improve information gathering and analysis skills,3
+presentation skills,weakness,Practice public speaking frequently,4
+networking,weakness,Develop professional communication habits,3
+positive attitude,weakness,Practice optimism and resilience,2
+hardworking,weakness,Improve consistency and avoid burnout,2
+analytical thinking,weakness,Work on logical reasoning exercises,3
+self motivation,weakness,Set achievable goals and reward progress,3
+
+communication,opportunity,Leverage communication skills for networking opportunities,3
+leadership,opportunity,Take leadership roles in projects and organizations,4
+technical skills,opportunity,Apply technical skills in emerging industries,5
+problem solving,opportunity,Participate in innovation challenges,4
+creativity,opportunity,Develop entrepreneurial ideas,4
+networking,opportunity,Expand professional relationships for growth,4
+research,opportunity,Engage in research publications and projects,4
+confidence,opportunity,Use confidence to seize new opportunities,3
+presentation skills,opportunity,Represent teams and organizations effectively,3
+
+competition,strength,Use competition as motivation for self-improvement,3
+technology changes,strength,Adapt quickly to technological advancements,4
+time pressure,strength,Perform efficiently under deadlines,3
+economic crisis,strength,Develop resilience during uncertainty,2
+
+burnout,weakness,Improve self-care and workload management,4
+
+stress,threat,Stress may affect productivity and decision making,3
+lack of confidence,threat,May reduce participation in opportunities,3
+financial issues,threat,Can hinder growth and investments,4
+
+machine learning,strength,Build AI-based applications,5
+artificial intelligence,strength,Develop intelligent automation projects,5
+python,strength,Create scalable backend applications,5
+data analysis,strength,Improve business decision making,5
+critical thinking,strength,Analyze problems before decisions,4
+decision making,strength,Practice strategic thinking,4
+negotiation,strength,Improve business discussions,3
+emotional intelligence,strength,Build stronger workplace relationships,4
+customer service,strength,Increase customer satisfaction,4
+sales,strength,Expand business revenue,4
+marketing,strength,Create effective campaigns,4
+branding,strength,Strengthen company identity,4
+innovation,strength,Generate unique business ideas,5
+strategic planning,strength,Create long-term business goals,5
+financial planning,strength,Manage budgets effectively,4
+project management,strength,Lead projects successfully,5
+cloud computing,strength,Deploy scalable solutions,5
+cybersecurity,strength,Protect organizational systems,5
+database management,strength,Maintain structured information,4
+business analytics,strength,Extract valuable business insights,5
+public speaking,strength,Deliver impactful presentations,4
+content creation,strength,Improve digital presence,3
+seo,strength,Increase website visibility,4
+social media,strength,Reach wider audiences,3
+entrepreneurship,strength,Launch innovative ventures,5
+
+machine learning,weakness,Complete ML certification courses,4
+artificial intelligence,weakness,Learn AI fundamentals gradually,4
+python,weakness,Practice coding daily,4
+data analysis,weakness,Work on real datasets,4
+critical thinking,weakness,Solve analytical case studies,3
+decision making,weakness,Practice evaluating alternatives,3
+negotiation,weakness,Attend communication workshops,3
+customer service,weakness,Improve listening skills,3
+sales,weakness,Practice customer interaction,3
+marketing,weakness,Study digital marketing strategies,4
+branding,weakness,Develop brand identity knowledge,3
+innovation,weakness,Practice brainstorming techniques,3
+financial planning,weakness,Learn budgeting fundamentals,4
+project management,weakness,Use Agile methodologies,4
+cloud computing,weakness,Learn cloud platforms,4
+cybersecurity,weakness,Understand security basics,4
+database management,weakness,Practice SQL regularly,4
+business analytics,weakness,Study BI tools like Power BI,4
+public speaking,weakness,Practice presentations frequently,3
+entrepreneurship,weakness,Develop business planning skills,4
+
+ai adoption,opportunity,Implement AI solutions for businesses,5
+digital marketing,opportunity,Reach global customers online,5
+business intelligence,opportunity,Improve strategic decisions,5
+automation,opportunity,Reduce manual work using AI,5
+startup funding,opportunity,Apply for investor funding,4
+hackathons,opportunity,Gain practical experience,4
+research papers,opportunity,Publish innovative findings,4
+open source,opportunity,Contribute to global projects,4
+github portfolio,opportunity,Showcase technical skills,4
+linkedin networking,opportunity,Build professional network,3
+international jobs,opportunity,Apply for overseas opportunities,5
+remote internships,opportunity,Gain global work experience,4
+online certifications,opportunity,Increase employability,4
+business consulting,opportunity,Offer advisory services,5
+ai consulting,opportunity,Help companies adopt AI,5
+freelance ai,opportunity,Generate independent income,5
+data visualization,opportunity,Create business dashboards,4
+predictive analytics,opportunity,Forecast business trends,5
+process optimization,opportunity,Improve operational efficiency,4
+digital transformation,opportunity,Modernize business workflows,5
+customer analytics,opportunity,Understand customer behavior,4
+business automation,opportunity,Automate repetitive tasks,5
+market expansion,opportunity,Enter new customer segments,4
+e-learning,opportunity,Learn advanced technologies online,3
+global collaboration,opportunity,Work with international teams,4
+
+ai competition,threat,Continuously update AI skills,4
+rapid technology changes,threat,Stay updated with industry trends,5
+data privacy,threat,Follow security best practices,5
+cyber fraud,threat,Implement secure authentication,5
+fake information,threat,Verify data before analysis,3
+high competition,threat,Differentiate through innovation,4
+economic recession,threat,Diversify income sources,4
+job automation,threat,Upskill continuously,5
+changing regulations,threat,Stay informed about legal changes,3
+customer expectations,threat,Improve service quality,4
+negative reviews,threat,Respond professionally to feedback,3
+resource shortage,threat,Optimize resource allocation,3
+server downtime,threat,Maintain backup infrastructure,4
+internet failure,threat,Plan offline alternatives,2
+ai bias,threat,Use diverse datasets,4
+ethical issues,threat,Follow responsible AI practices,4
+data leakage,threat,Encrypt sensitive information,5
+software bugs,threat,Perform regular testing,3
+project failure,threat,Improve project planning,4
+low productivity,threat,Optimize daily workflow,3
+market uncertainty,threat,Monitor business trends,4
+changing customer needs,threat,Collect continuous feedback,4
+supply chain issues,threat,Maintain alternative suppliers,3
+business disruption,threat,Develop contingency plans,4
+talent shortage,threat,Invest in employee development,4

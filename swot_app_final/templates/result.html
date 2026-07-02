@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SWOT Report</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            background-color: #f4f6f8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .score {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .growth {
+            background-color: #d1e7dd;
+        }
+
+        .risk {
+            background-color: #f8d7da;
+        }
+
+        .suggestions {
+            margin-top: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .keyword-box {
+            background-color: #eef1f4;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>SWOT Analysis Report</h2>
+
+    <!-- Growth Score -->
+    <div class="score growth">
+        <b>Growth Score:</b> {{ growth }}
+    </div>
+
+    <!-- Risk Score -->
+    <div class="score risk">
+        <b>Risk Score:</b> {{ risk }}
+    </div>
+
+    <!-- Suggestions -->
+    <div class="suggestions">
+
+        <h3>Suggestions</h3>
+
+        <ul>
+            {% for s in suggestions %}
+                <li>{{ s }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+
+    <!-- Available Keywords -->
+
+    {% if strength_keys %}
+    <div class="keyword-box">
+
+        <h3>Available Strength Keywords</h3>
+
+        <ul>
+            {% for k in strength_keys %}
+                <li>{{ k }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+    {% endif %}
+
+    {% if weakness_keys %}
+    <div class="keyword-box">
+
+        <h3>Available Weakness Keywords</h3>
+
+        <ul>
+            {% for k in weakness_keys %}
+                <li>{{ k }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+    {% endif %}
+
+    {% if opportunity_keys %}
+    <div class="keyword-box">
+
+        <h3>Available Opportunity Keywords</h3>
+
+        <ul>
+            {% for k in opportunity_keys %}
+                <li>{{ k }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+    {% endif %}
+
+    {% if threat_keys %}
+    <div class="keyword-box">
+
+        <h3>Available Threat Keywords</h3>
+
+        <ul>
+            {% for k in threat_keys %}
+                <li>{{ k }}</li>
+            {% endfor %}
+        </ul>
+c
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
